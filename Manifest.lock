@@ -1,0 +1,20 @@
+PODS:
+  - IQKeyboardManagerSwift (6.5.16)
+  - UIGradient (1.3.2)
+
+DEPENDENCIES:
+  - IQKeyboardManagerSwift (~> 6.5)
+  - UIGradient
+
+SPEC REPOS:
+  trunk:
+    - IQKeyboardManagerSwift
+    - UIGradient
+
+SPEC CHECKSUMS:
+  IQKeyboardManagerSwift: 12d89768845bb77b55cc092ecc2b1f9370f06b76
+  UIGradient: 2364e9ebac232686db220713b4d42a68222fffb2
+
+PODFILE CHECKSUM: aac4a8721e7ebe6d3a20261a62a0672a5dfcf54b
+
+COCOAPODS: 1.14.3
